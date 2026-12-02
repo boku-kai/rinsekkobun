@@ -1,0 +1,73 @@
+{
+ "id": "w260",
+ "repo": "rinsekkobun",
+ "repository": "https://github.com/boku-kai/rinsekkobun",
+ "title": "臨石鼓文",
+ "writer": "呉昌碩",
+ "script": "篆書",
+ "era": "清",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/967561",
+   "title": "呉昌碩書画譜.（1）",
+   "year": 1921,
+   "source": "https://dl.ndl.go.jp/pid/967561",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/967561/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/967561/images/005.jpg",
+     "thumb": "ndl/967561/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/967561/R0000005",
+     "width": 4105,
+     "height": 2635,
+     "rect": [
+      780,
+      419,
+      1158,
+      1872
+     ]
+    },
+    {
+     "file": "ndl/967561/images/006.jpg",
+     "thumb": "ndl/967561/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/967561/R0000006",
+     "width": 4105,
+     "height": 2635,
+     "rect": [
+      780,
+      427,
+      1154,
+      1839
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 83,
+  "books": [
+   {
+    "book": "臨石鼓文 (1921 年の複製)",
+    "year": "1921",
+    "source": "https://dl.ndl.go.jp/pid/967561",
+    "holder": "国立国会図書館",
+    "count": 83,
+    "scripts": {
+     "篆書": 83
+    }
+   }
+  ]
+ }
+}
